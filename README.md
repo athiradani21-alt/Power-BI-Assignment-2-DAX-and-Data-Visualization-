@@ -50,11 +50,17 @@ These are step-by-step instructions to recreate the visualizations, calculated c
 ### Question 5
 
    a) Select New Measures and create:
+   
                                 * Total sales
+                                
                                 * Total Rows
+                                
                                 * Missing Address
+                                
                                 * Valid Email ID
+                                
                                 * Max Sales Amount
+                                
                                 * Min Sales Amount
                                 
   b) In Visualization, Select Card and display these Measures.                            
