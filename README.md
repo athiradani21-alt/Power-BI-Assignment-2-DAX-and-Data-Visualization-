@@ -17,27 +17,27 @@ These are step-by-step instructions to recreate the visualizations, calculated c
 
 ### Question 1
 
-    a)Open Amazingcart.xlsx and highlight the range containing Country and Total Orders.
+     a) Open Amazingcart.xlsx and highlight the range containing Country and Total Orders.
 
-    b) Navigate to Insert > Charts > Insert Column or Bar Chart.
+     b) Navigate to Insert > Charts > Insert Column or Bar Chart.
 
-    c)Select Clustered Column.
+     c) Select Clustered Column.
 
-    d)Set the chart title to "Countries with Highest Order Placements".
+     d) Set the chart title to "Countries with Highest Order Placements".
 
-    e)Add Axis Titles: Label the horizontal axis "Country" and the vertical axis "Number of Orders".
+     e) Add Axis Titles: Label the horizontal axis "Country" and the vertical axis "Number of Orders".
     
 ### Question 2
 
-    a)Open Customer_Data.xlsx and highlight the Date and Order Count columns.
+    a)Open CustomerData.xlsx and highlight the Date and Order Count columns.
 
     b)Go to Insert > Charts > Insert Line or Area Chart.
 
-   c)Choose Line with Markers (or standard Line).
+    c)Choose Line with Markers .
 
-   d)Set the chart title to "Count of Orders Received Per Date".
+    d)Set the chart title to "Count of Orders Received Per Date".
 
-   e)Add Axis Titles: Label the X-axis "Date" and the Y-axis "Order Count".
+    e)Add Axis Titles: Label the X-axis "Date" and the Y-axis "Order Count".
 
 ### Question 3
 
