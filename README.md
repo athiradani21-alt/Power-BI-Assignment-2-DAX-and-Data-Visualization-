@@ -7,9 +7,9 @@ The raw datasets are  attached along with this file.
 
 * Amazingcart.xlsx
 
-* Customer_Data.xlsx
+* Customer Data.xlsx
 
-* Employee_Layoffs.xlsx
+* Employee layoffs.xlsx
 
 ## Data Visualization
 
@@ -19,43 +19,52 @@ These are step-by-step instructions to recreate the visualizations, calculated c
 
      a) Open Amazingcart.xlsx .
 
+     b) Select Clustered Column from Visualization.
 
-
-     c) Select Clustered Column from Visualization.
-
-.
-
-     e) Add Axis Titles: Label the horizontal axis "Country" and the vertical axis "Number of Orders".
+     c) Add Axis Titles: Label the horizontal axis "Country" and the vertical axis "Number of Orders".
     
 ### Question 2
 
     a)Open CustomerData.xlsx .
 
-    b)Go to Visualization and choose ba.
+    b)Go to Visualization and choose Line Chart.
 
     c)Add Axis Titles: Label the X-axis "Date" and the Y-axis "Order Count".
 
 ### Question 3
 
-   a)Open Employee_Layoffs.xlsx and select the Location and Number of Layoffs data columns.
+    a)Open Employee_Layoffs.xlsx and select the Location and Number of Layoffs data columns.
 
-   b)Go to Insert > Charts > Insert Pie or Doughnut Chart.
-
-   
+    b)Go to Visualization and choose Pie Chart.
 
 ### Question 4
 
- a) Select the Calculates columns.
+    a) Select the Calculates columns.
  
- b)Insert a new column titled Calculated Total Price next to Total Price.
+    b)Insert a new column titled Calculated Total Price next to Total Price.
  
- DAX:
+     DAX:
  
- Calculated Total Price = 'Customer_Data'[Quantity] * 'Customer_Data'[Price]
+     Calculated Total Price = 'Customer_Data'[Quantity] * 'Customer_Data'[Price]
  
 ### Question 5
 
- a)
+   a) Select New Measures and create:
+                                * Total sales
+                                * Total Rows
+                                * Missing Address
+                                * Valid Email ID
+                                * Max Sales Amount
+                                * Min Sales Amount
+                                
+  b) In Visualization, Select Card and display these Measures.                            
+
+
+          
+     
+ 
+ 
+ 
  
 
    
