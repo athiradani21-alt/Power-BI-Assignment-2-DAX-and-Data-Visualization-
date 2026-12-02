@@ -17,27 +17,23 @@ These are step-by-step instructions to recreate the visualizations, calculated c
 
 ### Question 1
 
-     a) Open Amazingcart.xlsx and highlight the range containing Country and Total Orders.
+     a) Open Amazingcart.xlsx .
 
-     b) Navigate to Insert > Charts > Insert Column or Bar Chart.
 
-     c) Select Clustered Column.
 
-     d) Set the chart title to "Countries with Highest Order Placements".
+     c) Select Clustered Column from Visualization.
+
+.
 
      e) Add Axis Titles: Label the horizontal axis "Country" and the vertical axis "Number of Orders".
     
 ### Question 2
 
-    a)Open CustomerData.xlsx and highlight the Date and Order Count columns.
+    a)Open CustomerData.xlsx .
 
-    b)Go to Insert > Charts > Insert Line or Area Chart.
+    b)Go to Visualization and choose ba.
 
-    c)Choose Line with Markers .
-
-    d)Set the chart title to "Count of Orders Received Per Date".
-
-    e)Add Axis Titles: Label the X-axis "Date" and the Y-axis "Order Count".
+    c)Add Axis Titles: Label the X-axis "Date" and the Y-axis "Order Count".
 
 ### Question 3
 
@@ -45,11 +41,7 @@ These are step-by-step instructions to recreate the visualizations, calculated c
 
    b)Go to Insert > Charts > Insert Pie or Doughnut Chart.
 
-   c)Select Pie.
-
-   d)Set the chart title to "Locations with Highest Number of Layoffs".
-
-   e)Right-click the pie slices, select Add Data Labels, and position them for clarity.
+   
 
 ### Question 4
 
